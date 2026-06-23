@@ -88,5 +88,75 @@ button {
         grid-template-columns: 1fr;
     }
 }
+/* MOBILE FIRST */
+.hero-text h1 {
+    font-size: 2rem;
+}
+
+.hero-text p {
+    font-size: 1rem;
+}
+
+/* TABLETTE */
+@media (min-width: 768px) {
+    .hero-text h1 {
+        font-size: 2.5rem;
+    }
+}
+
+/* DESKTOP */
+@media (min-width: 1200px) {
+    .hero-text h1 {
+        font-size: 3rem;
+    }
+}
+/* ================= RESPONSIVE ================= */
+
+/* 📱 MOBILE (≤576px) */
+@media (max-width: 576px) {
+
+    .hero {
+        text-align: center;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-card {
+        padding: 15px;
+        font-size: 0.9rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+}
 
 
+/* 📲 TABLETTE (≥768px) */
+@media (min-width: 768px) {
+
+    .bento-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* 💻 DESKTOP (≥1200px) */
+@media (min-width: 1200px) {
+
+    .bento-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .container {
+        max-width: 1140px;
+    }
+
+
+img {
+    max-width: 50%;
+    height: auto;
+}
