@@ -2,166 +2,169 @@
 <html lang="fr">
 <head>
 
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Diop-Meissa-baba-AfriTalent — Accueil</title>
- <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AfriTalent — Freelances</title>
 
- 
- <link
-href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
-rel="stylesheet">
- <link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
 
-<button id="topBtn">↑</button>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
 <body>
-    <header>
+
+<!-- TOP BUTTON -->
+<button id="topBtn">↑</button>
+
+<!-- NAVBAR -->
 <nav class="navbar navbar-expand-lg bg-light shadow-sm fixed-top">
   <div class="container">
-    <a class="navbar-brand fw-bold" href="index.html">AfriTalent</a> 
-   
+
+    <a class="navbar-brand fw-bold" href="index.html">AfriTalent</a>
 
     <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
       ☰
     </button>
-    <button id="themeToggle" class="btn btn-outline-dark ms-3">🌙</button>
 
     <div class="collapse navbar-collapse" id="menu">
+
       <ul class="navbar-nav ms-auto">
         <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
-        <li class="nav-item"><a class="nav-link" href="freelances.html">Freelances</a></li>
+        <li class="nav-item"><a class="nav-link active" href="#">Freelances</a></li>
         <li class="nav-item"><a class="nav-link" href="tarifs.html">Tarifs</a></li>
         <li class="nav-item"><a class="nav-link" href="abouts.html">À propos</a></li>
         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
       </ul>
+
+      <!-- DARK MODE -->
+      <button id="themeToggle" class="btn btn-outline-dark ms-3">🌙</button>
+
     </div>
   </div>
 </nav>
-</header>
-<main style="margin-top:80px;"></main>
- <h1 class="text-center my-4">Nos freelances</h1>
- 
 
-<div class="container">
-  <div class="row g-4">
+<!-- MAIN -->
+<main class="container mt-5 pt-5 fade-in">
 
-    <!-- Profil 1 -->
-    <div class="col-md-4">
-      <div class="card h-100 shadow">
-        <img src="images/image4.jpg" class="card-img-top" alt="Ali">
-        <div class="card-body text-center">
-          <h5>Ali</h5>
-          <p>Développeur Web</p>
-          <p><strong>25€/h</strong></p>
-        </div>
-      </div>
+<h1 class="text-center mb-5">Nos freelances</h1>
+
+<div class="row g-4">
+
+<!-- CARD TEMPLATE -->
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card h-100 shadow">
+    <img src="images/image4.jpg" class="card-img-top img-fluid" alt="Ali">
+    <div class="card-body text-center">
+      <h5>Ali</h5>
+      <p>Développeur Web</p>
+      <p><strong>25€/h</strong></p>
     </div>
-
-    <!-- Profil 2 -->
-    <div class="col-md-4">
-      <div class="card h-100 shadow">
-        <img src="images/image2.jpg" class="card-img-top" alt="Fatou">
-        <div class="card-body text-center">
-          <h5>Fatou</h5>
-          <p>Designer UI/UX</p>
-          <p><strong>30€/h</strong></p>
-        </div>
-      </div>
-    </div>
-
-    <!-- Profil 3 -->
-    <div class="col-md-4">
-      <div class="card h-100 shadow">
-        <img src="images/image3.jpg" class="card-img-top" alt="Moussa">
-        <div class="card-body text-center">
-          <h5>Moussa</h5>
-          <p>Développeur Mobile</p>
-          <p><strong>28€/h</strong></p>
-        </div>
-      </div>
-    </div>
-    <div class="col-md-4">
-      <div class="card h-100 shadow">
-        <img src="images/image6.jpg" class="card-img-top" alt="Fatou">
-        <div class="card-body text-center">
-          <h5>rose</h5>
-          <p>Designer UI/UX</p>
-          <p><strong>30€/h</strong></p>
-        </div>
-      </div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="card h-100 shadow">
-        <img src="images/image7.jpg" class="card-img-top" alt="Fatou">
-        <div class="card-body text-center">
-          <h5>habib</h5>
-          <p>Designer UI/UX</p>
-          <p><strong>30€/h</strong></p>
-        </div>
-      </div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="card h-100 shadow">
-        <img src="images/image5.jpg" class="card-img-top" alt="Fatou">
-        <div class="card-body text-center">
-          <h5>meissa</h5>
-          <p>Designer UI/UX</p>
-          <p><strong>30€/h</strong></p>
-        </div>
-      </div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="card h-100 shadow">
-        <img src="images/image8.jpg" class="card-img-top" alt="Fatou">
-        <div class="card-body text-center">
-          <h5>aissatou</h5>
-          <p>Designer UI/UX</p>
-          <p><strong>30€/h</strong></p>
-        </div>
-      </div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="card h-100 shadow">
-        <img src="images/image9.jpg" class="card-img-top" alt="Fatou">
-        <div class="card-body text-center">
-          <h5>paul</h5>
-          <p>Designer UI/UX</p>
-          <p><strong>30€/h</strong></p>
-        </div>
-      </div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="card h-100 shadow">
-        <img src="images/image10.jpg" class="card-img-top" alt="Fatou">
-        <div class="card-body text-center">
-          <h5>ibrahima</h5>
-          <p>Designer UI/UX</p>
-          <p><strong>30€/h</strong></p>
-        </div>
-      </div>
-    </div>
-
-    
-
   </div>
 </div>
+
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card h-100 shadow">
+    <img src="images/image8.jpg" class="card-img-top img-fluid" alt="Alice">
+    <div class="card-body text-center">
+      <h5>alice</h5>
+      <p>web designer</p>
+      <p><strong>25€/h</strong></p>
+    </div>
+  </div>
+</div>
+
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card h-100 shadow">
+    <img src="images/image5.jpg" class="card-img-top img-fluid" alt="Adama">
+    <div class="card-body text-center">
+      <h5>adama</h5>
+      <p>Développeur Web</p>
+      <p><strong>25€/h</strong></p>
+    </div>
+  </div>
+</div>
+
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card h-100 shadow">
+    <img src="images/image2.jpg" class="card-img-top img-fluid" alt="Fatou">
+    <div class="card-body text-center">
+      <h5>Fatou</h5>
+      <p>Designer UI/UX</p>
+      <p><strong>30€/h</strong></p>
+    </div>
+  </div>
+</div>
+
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card h-100 shadow">
+    <img src="images/image3.jpg" class="card-img-top img-fluid" alt="Moussa">
+    <div class="card-body text-center">
+      <h5>Moussa</h5>
+      <p>Développeur Mobile</p>
+      <p><strong>28€/h</strong></p>
+    </div>
+  </div>
+</div>
+
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card h-100 shadow">
+    <img src="images/image6.jpg" class="card-img-top img-fluid" alt="Rose">
+    <div class="card-body text-center">
+      <h5>Rose</h5>
+      <p>Designer UI/UX</p>
+      <p><strong>30€/h</strong></p>
+    </div>
+  </div>
+</div>
+
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card h-100 shadow">
+    <img src="images/image7.jpg" class="card-img-top img-fluid" alt="Habib">
+    <div class="card-body text-center">
+      <h5>Habib</h5>
+      <p>Développeur</p>
+      <p><strong>30€/h</strong></p>
+    </div>
+  </div>
+</div>
+
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card h-100 shadow">
+    <img src="images/image9.jpg" class="card-img-top img-fluid" alt="Meissa">
+    <div class="card-body text-center">
+      <h5>Meissa</h5>
+      <p>UI/UX Designer</p>
+      <p><strong>30€/h</strong></p>
+    </div>
+  </div>
+</div>
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card h-100 shadow">
+    <img src="images/image10.jpg" class="card-img-top img-fluid" alt="mohamed">
+    <div class="card-body text-center">
+      <h5>mohamed</h5>
+      <p>Développeur Web</p>
+      <p><strong>25€/h</strong></p>
+    </div>
+  </div>
+</div>
+
+
+</div>
+
+</main>
+
+<!-- FOOTER -->
 <footer class="bg-dark text-white text-center p-3 mt-5">
 <p>© 2026 AfriTalent</p>
 </footer>
 
+<!-- SCRIPTS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
 
-
-
- <script
-src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
-></script>
-
- <script src="js/main.js"></script>
- </body>
+</body>
 </html>
-

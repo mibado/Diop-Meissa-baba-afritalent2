@@ -200,3 +200,18 @@ body.dark .bg-light {
     cursor: pointer;
     z-index: 999;
 }
+
+/* FADE-IN */
+.fade-in {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+section {
+    padding: 40px 0;
+}

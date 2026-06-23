@@ -43,3 +43,53 @@ topBtn.addEventListener("click", () => {
         behavior: "smooth"
     });
 });
+
+const counters = document.querySelectorAll(".counter");
+
+const animateCounter = (counter) => {
+    const target = +counter.getAttribute("data-target");
+    let count = 0;
+
+    const update = () => {
+        const increment = target / 100;
+
+        if (count < target) {
+            count += increment;
+            counter.innerText = Math.ceil(count);
+            requestAnimationFrame(update);
+        } else {
+            counter.innerText = target;
+        }
+    };
+
+    update();
+};
+
+const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            animateCounter(entry.target);
+            counterObserver.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.5
+});
+
+counters.forEach(counter => {
+    counterObserver.observe(counter);
+});
+const faders = document.querySelectorAll(".fade-in");
+
+const fadeObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+            fadeObserver.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.2
+});
+
+faders.forEach(el => fadeObserver.observe(el));

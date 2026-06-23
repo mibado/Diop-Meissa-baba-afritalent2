@@ -2,52 +2,53 @@
 <html lang="fr">
 <head>
 
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Diop-Meissa-baba-AfriTalent — Accueil</title>
- <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AfriTalent — Accueil</title>
 
- 
- <link
-href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
-rel="stylesheet">
- <link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
 
-<button id="topBtn">↑</button>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
 <body>
-    <header>
+
+<!-- NAVBAR -->
 <nav class="navbar navbar-expand-lg bg-light shadow-sm fixed-top">
   <div class="container">
-    <a class="navbar-brand fw-bold" href="index.html">AfriTalent</a> 
-   
+    <a class="navbar-brand fw-bold" href="#">AfriTalent</a>
 
     <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
       ☰
     </button>
-    <button id="themeToggle" class="btn btn-outline-dark ms-3">🌙</button>
-    
 
     <div class="collapse navbar-collapse" id="menu">
       <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link active" href="#">Accueil</a></li>
         <li class="nav-item"><a class="nav-link" href="freelances.html">Freelances</a></li>
         <li class="nav-item"><a class="nav-link" href="tarifs.html">Tarifs</a></li>
         <li class="nav-item"><a class="nav-link" href="abouts.html">À propos</a></li>
         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
       </ul>
+
+      <!-- DARK MODE -->
+      <button id="themeToggle" class="btn btn-outline-dark ms-3">🌙</button>
     </div>
   </div>
 </nav>
-</header>
 
-<main style="margin-top:80px;">
+<!-- MAIN -->
+<main style="margin-top:90px;">
 
- <!-- HERO -->
-<section class="hero py-5">
+<!-- HERO -->
+<section class="hero py-5 fade-in">
   <div class="container">
     <div class="row align-items-center">
 
-      <div class="col-md-6">
+      <div class="col-12 col-md-6">
         <h1 class="display-5 fw-bold">Trouvez les meilleurs freelances tech en Afrique</h1>
         <p class="lead">Travaillez avec des experts qualifiés pour vos projets digitaux.</p>
 
@@ -57,23 +58,20 @@ rel="stylesheet">
         </div>
       </div>
 
-      <div class="col-md-6 text-center">
+      <div class="col-12 col-md-6 text-center">
         <img src="images/freelancess.jpg" class="img-fluid hero-img" alt="Freelance">
       </div>
 
     </div>
   </div>
-</section> 
+</section>
 
-
-
-<!-- COMMENT ÇA MARCHE -->
-<section class="py-5 bg-light">
+<!-- BENTO -->
+<section class="py-5 bg-light fade-in">
   <div class="container">
     <h2 class="text-center mb-5">Comment ça marche ?</h2>
 
     <div class="bento-grid">
-
       <div class="bento-item big">
         <h5>1. Créez un compte</h5>
         <p>Inscription rapide et gratuite.</p>
@@ -93,32 +91,76 @@ rel="stylesheet">
         <h5>🚀 Lancez votre projet</h5>
         <p>Collaborez efficacement avec des experts africains.</p>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- CATÉGORIES -->
-<section class="py-5">
+<!-- CATEGORIES -->
+<section class="py-5 fade-in">
   <div class="container">
     <h2 class="text-center mb-4">Catégories</h2>
 
     <div class="row g-3">
-      <div class="col-12 col-md-6 col-lg-4"></div><div class="category-card">💻 Développement Web</div></div>
-      <div class="col-12 col-md-6 col-lg-4"></div><div class="category-card">🎨 UI/UX Design</div></div>
-      <div class="col-12 col-md-6 col-lg-4"></div><div class="category-card">📈 Marketing</div></div>
-      <div class="col-12 col-md-6 col-lg-4"></div><div class="category-card">🤖 Data & IA</div></div>
-      <div class="col-12 col-md-6 col-lg-4"></div><div class="category-card">✍️ Rédaction</div></div>
-      <div class="col-12 col-md-6 col-lg-4"></div><div class="category-card">☁️ DevOps</div></div>
 
-      
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="category-card">💻 Développement Web</div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="category-card">🎨 UI/UX Design</div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="category-card">📈 Marketing</div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="category-card">🤖 Data & IA</div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="category-card">✍️ Rédaction</div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="category-card">☁️ DevOps</div>
+      </div>
 
     </div>
   </div>
 </section>
 
-<!-- TÉMOIGNAGES -->
-<section class="py-5 bg-light">
+<!-- COMPTEURS -->
+<section class="py-5 text-center fade-in">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-6 col-md-3">
+        <h2 class="counter" data-target="500">0</h2>
+        <p>Freelances</p>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <h2 class="counter" data-target="120">0</h2>
+        <p>Projets</p>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <h2 class="counter" data-target="98">0</h2>
+        <p>Satisfaction %</p>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <h2 class="counter" data-target="15">0</h2>
+        <p>Pays</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CAROUSEL -->
+<section class="py-5 bg-light fade-in">
   <div class="container">
     <h2 class="text-center mb-4">Témoignages</h2>
 
@@ -149,7 +191,6 @@ rel="stylesheet">
 
       </div>
 
-      <!-- Boutons -->
       <button class="carousel-control-prev" type="button" data-bs-target="#carouselTemoignages" data-bs-slide="prev">
         <span class="carousel-control-prev-icon"></span>
       </button>
@@ -159,11 +200,11 @@ rel="stylesheet">
       </button>
 
     </div>
-
   </div>
 </section>
+
 <!-- CTA -->
-<section class="py-5 text-center">
+<section class="py-5 text-center fade-in">
   <div class="container">
     <h2>Rejoignez AfriTalent dès aujourd’hui</h2>
     <button class="btn btn-success mt-3">S'inscrire</button>
@@ -172,17 +213,17 @@ rel="stylesheet">
 
 </main>
 
+<!-- FOOTER -->
 <footer class="bg-dark text-white text-center p-3">
 <p>© 2026 AfriTalent</p>
 </footer>
 
+<!-- TOP BUTTON -->
+<button id="topBtn">↑</button>
+
+<!-- SCRIPTS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 <script src="js/main.js"></script>
 
-
-
-
- 
- </body>
+</body>
 </html>
-
