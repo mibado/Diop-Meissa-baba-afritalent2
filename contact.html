@@ -54,22 +54,27 @@
 <div class="row g-4">
 
 <!-- FORM -->
+ 
 <div class="col-12 col-md-6">
-  <form class="p-3 shadow-sm rounded bg-white">
+  <form class="p-3 shadow-sm rounded bg-white" id="contactForm">
 
     <div class="mb-3">
       <label class="form-label">Nom</label>
-      <input type="text" class="form-control" required>
+      <input type="text" id="nom" class="form-control" required>
+      <small class="text-danger" id="errorNom"></small>
     </div>
 
     <div class="mb-3">
       <label class="form-label">Prénom</label>
-      <input type="text" class="form-control" required>
+      <input type="text" id="prenom" class="form-control" required>
+      <small class="text-danger" id="errorPrenom"></small>
     </div>
 
     <div class="mb-3">
       <label class="form-label">Email</label>
-      <input type="email" class="form-control" required>
+      <input type="email" id="email" class="form-control" required>
+        <small class="text-danger" id="errorEmail"></small>
+
     </div>
 
     <div class="mb-3">
@@ -83,7 +88,7 @@
 
     <div class="mb-3">
       <label class="form-label">Message</label>
-      <textarea class="form-control" rows="4" required></textarea>
+      <textarea id="message" class="form-control" rows="4" required></textarea>
     </div>
 
     <button class="btn btn-primary w-100">Envoyer</button>

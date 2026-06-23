@@ -49,109 +49,153 @@
 <!-- MAIN -->
 <main class="container mt-5 pt-5 fade-in">
 
-<h1 class="text-center mb-5">Nos freelances</h1>
+<h1 class="text-center mb-4">Nos freelances</h1>
 
+<!-- FILTRES -->
+<div class="text-center mb-4">
+
+  <button class="btn btn-outline-primary filter-btn" data-filter="all">Tous</button>
+  <button class="btn btn-outline-primary filter-btn" data-filter="dev">Développement</button>
+  <button class="btn btn-outline-primary filter-btn" data-filter="design">Design</button>
+  <button class="btn btn-outline-primary filter-btn" data-filter="mobile">Mobile</button>
+
+</div>
+
+<!-- GRID -->
 <div class="row g-4">
 
-<!-- CARD TEMPLATE -->
-<div class="col-12 col-md-6 col-lg-4">
-  <div class="card h-100 shadow">
+<!-- 1 -->
+<div class="col-12 col-md-6 col-lg-4 freelance-card" data-category="dev">
+  <div class="card h-100 shadow-sm">
+
     <img src="images/image4.jpg" class="card-img-top img-fluid" alt="Ali">
+
     <div class="card-body text-center">
-      <h5>Ali</h5>
-      <p>Développeur Web</p>
-      <p><strong>25€/h</strong></p>
+      <h5 class="fw-bold">Ali</h5>
+      <p class="text-muted">Développeur Web</p>
+      <p class="fw-bold text-primary">25€/h</p>
     </div>
+
   </div>
 </div>
 
-<div class="col-12 col-md-6 col-lg-4">
-  <div class="card h-100 shadow">
-    <img src="images/image8.jpg" class="card-img-top img-fluid" alt="Alice">
+<!-- 2 -->
+<div class="col-12 col-md-6 col-lg-4 freelance-card" data-category="design">
+  <div class="card h-100 shadow-sm">
+
+    <img src="images/image8.jpg" class="card-img-top img-fluid" alt="alice">
+
     <div class="card-body text-center">
-      <h5>alice</h5>
-      <p>web designer</p>
-      <p><strong>25€/h</strong></p>
+      <h5 class="fw-bold">Alice</h5>
+      <p class="text-muted">UI/UX Designer</p>
+      <p class="fw-bold text-primary">30€/h</p>
     </div>
+
   </div>
 </div>
+<!-- 3 -->
+<div class="col-12 col-md-6 col-lg-4 freelance-card" data-category="design">
+  <div class="card h-100 shadow-sm">
 
-<div class="col-12 col-md-6 col-lg-4">
-  <div class="card h-100 shadow">
     <img src="images/image5.jpg" class="card-img-top img-fluid" alt="Adama">
+
     <div class="card-body text-center">
-      <h5>adama</h5>
-      <p>Développeur Web</p>
-      <p><strong>25€/h</strong></p>
+      <h5 class="fw-bold">adama</h5>
+      <p class="text-muted">UI/UX Designer</p>
+      <p class="fw-bold text-primary">30€/h</p>
     </div>
+
   </div>
 </div>
+<!-- 4 -->
+<div class="col-12 col-md-6 col-lg-4 freelance-card" data-category="design">
+  <div class="card h-100 shadow-sm">
 
-<div class="col-12 col-md-6 col-lg-4">
-  <div class="card h-100 shadow">
     <img src="images/image2.jpg" class="card-img-top img-fluid" alt="Fatou">
+
     <div class="card-body text-center">
-      <h5>Fatou</h5>
-      <p>Designer UI/UX</p>
-      <p><strong>30€/h</strong></p>
+      <h5 class="fw-bold">Fatou</h5>
+      <p class="text-muted">UI/UX Designer</p>
+      <p class="fw-bold text-primary">30€/h</p>
     </div>
+
   </div>
 </div>
 
-<div class="col-12 col-md-6 col-lg-4">
-  <div class="card h-100 shadow">
+<!-- 5 -->
+<div class="col-12 col-md-6 col-lg-4 freelance-card" data-category="mobile">
+  <div class="card h-100 shadow-sm">
+
     <img src="images/image3.jpg" class="card-img-top img-fluid" alt="Moussa">
+
     <div class="card-body text-center">
-      <h5>Moussa</h5>
-      <p>Développeur Mobile</p>
-      <p><strong>28€/h</strong></p>
+      <h5 class="fw-bold">Moussa</h5>
+      <p class="text-muted">Développeur Mobile</p>
+      <p class="fw-bold text-primary">28€/h</p>
     </div>
+
   </div>
 </div>
 
-<div class="col-12 col-md-6 col-lg-4">
-  <div class="card h-100 shadow">
+<!-- 6 -->
+<div class="col-12 col-md-6 col-lg-4 freelance-card" data-category="design">
+  <div class="card h-100 shadow-sm">
+
     <img src="images/image6.jpg" class="card-img-top img-fluid" alt="Rose">
+
     <div class="card-body text-center">
-      <h5>Rose</h5>
-      <p>Designer UI/UX</p>
-      <p><strong>30€/h</strong></p>
+      <h5 class="fw-bold">Rose</h5>
+      <p class="text-muted">UI/UX Designer</p>
+      <p class="fw-bold text-primary">30€/h</p>
     </div>
+
   </div>
 </div>
 
-<div class="col-12 col-md-6 col-lg-4">
-  <div class="card h-100 shadow">
+<!-- 7 -->
+<div class="col-12 col-md-6 col-lg-4 freelance-card" data-category="dev">
+  <div class="card h-100 shadow-sm">
+
     <img src="images/image7.jpg" class="card-img-top img-fluid" alt="Habib">
+
     <div class="card-body text-center">
-      <h5>Habib</h5>
-      <p>Développeur</p>
-      <p><strong>30€/h</strong></p>
+      <h5 class="fw-bold">Habib</h5>
+      <p class="text-muted">Développeur Web</p>
+      <p class="fw-bold text-primary">30€/h</p>
     </div>
+
   </div>
 </div>
 
-<div class="col-12 col-md-6 col-lg-4">
-  <div class="card h-100 shadow">
-    <img src="images/image9.jpg" class="card-img-top img-fluid" alt="Meissa">
+<!-- 8 -->
+<div class="col-12 col-md-6 col-lg-4 freelance-card" data-category="design">
+  <div class="card h-100 shadow-sm">
+
+    <img src="images/image9.jpg" class="card-img-top img-fluid" alt="meissa">
+
     <div class="card-body text-center">
-      <h5>Meissa</h5>
-      <p>UI/UX Designer</p>
-      <p><strong>30€/h</strong></p>
+      <h5 class="fw-bold">meissa</h5>
+      <p class="text-muted">UI/UX Designer</p>
+      <p class="fw-bold text-primary">30€/h</p>
     </div>
-  </div>
-</div>
-<div class="col-12 col-md-6 col-lg-4">
-  <div class="card h-100 shadow">
-    <img src="images/image10.jpg" class="card-img-top img-fluid" alt="mohamed">
-    <div class="card-body text-center">
-      <h5>mohamed</h5>
-      <p>Développeur Web</p>
-      <p><strong>25€/h</strong></p>
-    </div>
+
   </div>
 </div>
 
+<!-- 9 -->
+<div class="col-12 col-md-6 col-lg-4 freelance-card" data-category="dev">
+  <div class="card h-100 shadow-sm">
+
+    <img src="images/image10.jpg" class="card-img-top img-fluid" alt="Mohamed">
+
+    <div class="card-body text-center">
+      <h5 class="fw-bold">Mohamed</h5>
+      <p class="text-muted">Développeur Web</p>
+      <p class="fw-bold text-primary">25€/h</p>
+    </div>
+
+  </div>
+</div>
 
 </div>
 
