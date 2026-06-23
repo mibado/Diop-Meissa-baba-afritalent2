@@ -160,3 +160,43 @@ img {
     max-width: 50%;
     height: auto;
 }
+
+/* DARK MODE */
+body.dark {
+    background: #111;
+    color: #eee;
+}
+
+body.dark .navbar {
+    background: #222 !important;
+}
+
+body.dark .card,
+body.dark .category-card,
+body.dark .bento-item {
+    background: #1a1a1a;
+    color: #fff;
+}
+
+body.dark .bg-light {
+    background: #1a1a1a !important;
+}
+/* NAVBAR SCROLL */
+.navbar.scrolled {
+    background: white !important;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    padding: 8px 0;
+}
+#topBtn {
+    position: fixed;
+    bottom: 30px;
+    right: 20px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 50%;
+    display: none;
+    cursor: pointer;
+    z-index: 999;
+}
