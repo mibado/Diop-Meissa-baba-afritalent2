@@ -40,36 +40,57 @@ rel="stylesheet">
 </header>
 
 <main style="margin-top:80px;">
-  
 
-<img src="images\freelancess.jpg" alt="images freelances" height="150 px">
+ <!-- HERO -->
+<section class="hero py-5">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <div class="col-md-6">
+        <h1 class="display-5 fw-bold">Trouvez les meilleurs freelances tech en Afrique</h1>
+        <p class="lead">Travaillez avec des experts qualifiés pour vos projets digitaux.</p>
+
+        <div class="mt-4">
+          <button class="btn btn-primary me-2">Je suis Freelance</button>
+          <button class="btn btn-dark">Je cherche un Freelance</button>
+        </div>
+      </div>
+
+      <div class="col-md-6 text-center">
+        <img src="images/freelancess.jpg" class="img-fluid hero-img" alt="Freelance">
+      </div>
+
+    </div>
+  </div>
+</section> 
+
+
 
 <!-- COMMENT ÇA MARCHE -->
 <section class="py-5 bg-light">
   <div class="container">
-    <h2 class="text-center mb-4">Comment ça marche ?</h2>
+    <h2 class="text-center mb-5">Comment ça marche ?</h2>
 
-    <div class="row g-4">
+    <div class="bento-grid">
 
-      <div class="col-md-4">
-        <div class="card p-3 shadow-sm h-100">
-          <h5>1. Créez un compte</h5>
-          <p>Inscription rapide et gratuite.</p>
-        </div>
+      <div class="bento-item big">
+        <h5>1. Créez un compte</h5>
+        <p>Inscription rapide et gratuite.</p>
       </div>
 
-      <div class="col-md-4">
-        <div class="card p-3 shadow-sm h-100">
-          <h5>2. Publiez un projet</h5>
-          <p>Décrivez vos besoins facilement.</p>
-        </div>
+      <div class="bento-item">
+        <h5>2. Publiez un projet</h5>
+        <p>Décrivez vos besoins facilement.</p>
       </div>
 
-      <div class="col-md-4">
-        <div class="card p-3 shadow-sm h-100">
-          <h5>3. Trouvez un freelance</h5>
-          <p>Choisissez le meilleur profil.</p>
-        </div>
+      <div class="bento-item">
+        <h5>3. Trouvez un freelance</h5>
+        <p>Choisissez le meilleur profil.</p>
+      </div>
+
+      <div class="bento-item wide">
+        <h5>🚀 Lancez votre projet</h5>
+        <p>Collaborez efficacement avec des experts africains.</p>
       </div>
 
     </div>
@@ -89,7 +110,6 @@ rel="stylesheet">
       <div class="col-md-4"><div class="category-card">🤖 Data & IA</div></div>
       <div class="col-md-4"><div class="category-card">✍️ Rédaction</div></div>
       <div class="col-md-4"><div class="category-card">☁️ DevOps</div></div>
-
     </div>
   </div>
 </section>
@@ -99,33 +119,46 @@ rel="stylesheet">
   <div class="container">
     <h2 class="text-center mb-4">Témoignages</h2>
 
-    <div class="row g-4">
+    <div id="carouselTemoignages" class="carousel slide" data-bs-ride="carousel">
 
-      <div class="col-md-4">
-        <div class="card p-3 shadow-sm">
-          <p>"Excellente plateforme !"</p>
-          <strong>Fatou</strong>
+      <div class="carousel-inner text-center">
+
+        <div class="carousel-item active">
+          <div class="card p-4 shadow-sm">
+            <p>"Excellente plateforme !"</p>
+            <strong>Fatou</strong>
+          </div>
         </div>
+
+        <div class="carousel-item">
+          <div class="card p-4 shadow-sm">
+            <p>"J'ai trouvé plusieurs clients."</p>
+            <strong>Moussa</strong>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="card p-4 shadow-sm">
+            <p>"Très facile à utiliser."</p>
+            <strong>Amina</strong>
+          </div>
+        </div>
+
       </div>
 
-      <div class="col-md-4">
-        <div class="card p-3 shadow-sm">
-          <p>"J'ai trouvé plusieurs clients."</p>
-          <strong>Moussa</strong>
-        </div>
-      </div>
+      <!-- Boutons -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselTemoignages" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
 
-      <div class="col-md-4">
-        <div class="card p-3 shadow-sm">
-          <p>"Très facile à utiliser."</p>
-          <strong>Amina</strong>
-        </div>
-      </div>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselTemoignages" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
 
     </div>
+
   </div>
 </section>
-
 <!-- CTA -->
 <section class="py-5 text-center">
   <div class="container">
